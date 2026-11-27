@@ -1,0 +1,67 @@
+[
+  {
+    "path": ".gitignore",
+    "bytes": 31,
+    "sha256": "4a0231d7ef9f71d49925a6f7167fcd3288a183760e5b8695fc570d5234308737"
+  },
+  {
+    "path": ".zenodo.json",
+    "bytes": 1984,
+    "sha256": "2fecb2aa738b8b28af69a0224d2dfe270a3eea36cf2a68a158cbdd1d127be858"
+  },
+  {
+    "path": "CITATION.cff",
+    "bytes": 618,
+    "sha256": "8b97ee7553d42796f588ed6d9b8e999c2c60429ef5ec03826a468601c089dbae"
+  },
+  {
+    "path": "CITATION.txt",
+    "bytes": 422,
+    "sha256": "5acb79d47638c3c9d883a70b170511c54c935f4d65e7730d07b4e3dd263f639a"
+  },
+  {
+    "path": "LICENSE",
+    "bytes": 1093,
+    "sha256": "a7b1fb9945e9b7ddfd8f9e61117c569614fc150e6aba5983cba34c2725c9f6e5"
+  },
+  {
+    "path": "README.md",
+    "bytes": 3584,
+    "sha256": "92172408e1cba6848240b81c163fbf9eec4f562e9f9b20ef6a63ea02cc8541e8"
+  },
+  {
+    "path": "code/reproduce_calibration.py",
+    "bytes": 25864,
+    "sha256": "755a1835338a99106bec5be6e720de31129ecacc2be1ee3fdcfba210693e5046"
+  },
+  {
+    "path": "data/calibration_sequences.json",
+    "bytes": 15742,
+    "sha256": "2d1ee39e484a784085ce83245bb7cac2a119f29c56f919191236282b00b5af3d"
+  },
+  {
+    "path": "data/sequence_sources.json",
+    "bytes": 1856,
+    "sha256": "f9eb5ffacdcff1330b0fadcfd71d01111417f92e63705384ee237cebff80643d"
+  },
+  {
+    "path": "results/calibration_results.csv",
+    "bytes": 1389,
+    "sha256": "24e4c8c3dc1dcd5952e9b49c0eded521f432b252a97fc39cc76382dc8ec70fa0"
+  },
+  {
+    "path": "results/calibration_results.json",
+    "bytes": 3570,
+    "sha256": "d0acd8509a6c8d9d6d6359d88b19f5429d260e9d8c172baa5d654bd1972aa63a"
+  },
+  {
+    "path": "results/run_metadata.json",
+    "bytes": 299,
+    "sha256": "41752584e997a0035c467d04c2c80b12cc361e95e37ae87fb80d517898652e38"
+  },
+  {
+    "path": "results/transform_validation.json",
+    "bytes": 275,
+    "sha256": "b5623678c6f3af3141f90615d3eb0b44506ce4ed41576e128bc676aa5bec9e13"
+  }
+]

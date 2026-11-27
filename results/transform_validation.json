@@ -1,0 +1,12 @@
+{
+  "BIN/BIN^-1": true,
+  "PSUM/PSUM^-1": true,
+  "INVERT/INVERT^-1": true,
+  "EULER/EULER^-1": true,
+  "EXP/LOG": true,
+  "FAC/FAC^-1": true,
+  "Q/Q^-1": true,
+  "EULER(unit_step)=partitions": true,
+  "EXP(unit_step)=Bell": true,
+  "EXP(connected_graphs)=all_graphs": true
+}

@@ -1,0 +1,47 @@
+{
+  "unit_step_0_1_1": {
+    "definition": "a_0=0 and a_n=1 for n>=1",
+    "source": "The sequence used in the manuscript as the image of Bell numbers under LOG and of partition numbers under EULER^{-1}.",
+    "indexing": "n=0,1,..."
+  },
+  "derangements_A000166": {
+    "definition": "D_0=1, D_1=0, and D_n=(n-1)(D_{n-1}+D_{n-2}) for n>=2",
+    "oeis": "A000166",
+    "url": "https://oeis.org/A000166",
+    "indexing": "OEIS offset 0; terms used from n=0"
+  },
+  "partitions_A000041": {
+    "definition": "p(0)=1; p(n) is the number of integer partitions of n",
+    "oeis": "A000041",
+    "url": "https://oeis.org/A000041",
+    "indexing": "OEIS offset 0; terms used from n=0"
+  },
+  "Bell_A000110": {
+    "definition": "B_n is the nth Bell number, with B_0=1",
+    "oeis": "A000110",
+    "url": "https://oeis.org/A000110",
+    "indexing": "OEIS offset 0; terms used from n=0"
+  },
+  "connected_labelled_graphs_c0_0_A001187": {
+    "definition": "c_0=0; for n>=1, c_n is the number of connected labelled simple graphs on n vertices",
+    "oeis": "A001187 (positive-index terms)",
+    "url": "https://oeis.org/A001187",
+    "indexing": "The computation uses c_0=0 for the connected-class EGF. OEIS A001187 lists a(0)=1 when the empty graph is counted; for n>=1 its terms agree with c_n.",
+    "not_to_be_confused_with": "A001349 counts connected unlabeled graphs and is not used here."
+  },
+  "2_binom_n_2": {
+    "definition": "a_n=2^{binom(n,2)}",
+    "source": "Synthetic test family from Theorem 6.1, k=1",
+    "indexing": "n=0,1,..."
+  },
+  "2_2binom_n_2": {
+    "definition": "a_n=2^{2 binom(n,2)}",
+    "source": "Synthetic test family from Theorem 6.1, k=2",
+    "indexing": "n=0,1,..."
+  },
+  "2_3binom_n_2": {
+    "definition": "a_n=2^{3 binom(n,2)}",
+    "source": "Synthetic test family from Theorem 6.1, k=3",
+    "indexing": "n=0,1,..."
+  }
+}

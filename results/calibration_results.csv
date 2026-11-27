@@ -1,0 +1,9 @@
+sequence,N,depth,chain,status,order_bound,degree_bound,recurrence_witness,elapsed_seconds
+unit_step_0_1_1,35,0,[],found,1,1,"{'effective_order': 1, 'effective_degree': 1, 'p_i_coefficients_low_to_high': [['0/1', '-1/1'], ['0/1', '1/1']]}",0.001
+derangements_A000166,35,0,[],found,2,1,"{'effective_order': 2, 'effective_degree': 1, 'p_i_coefficients_low_to_high': [['-1/1', '-1/1'], ['-1/1', '-1/1'], ['1/1']]}",0.003
+partitions_A000041,35,1,['EULER^-1'],found,1,1,"{'effective_order': 1, 'effective_degree': 1, 'p_i_coefficients_low_to_high': [['0/1', '-1/1'], ['0/1', '1/1']]}",0.047
+Bell_A000110,35,1,['LOG'],found,1,1,"{'effective_order': 1, 'effective_degree': 1, 'p_i_coefficients_low_to_high': [['0/1', '-1/1'], ['0/1', '1/1']]}",0.054
+connected_labelled_graphs_c0_0_A001187,35,2,"['EXP', 'Q^-1']",found,1,0,"{'effective_order': 1, 'effective_degree': 0, 'p_i_coefficients_low_to_high': [['-1/1'], ['1/1']]}",0.828
+2_binom_n_2,35,1,['Q^-1'],found,1,0,"{'effective_order': 1, 'effective_degree': 0, 'p_i_coefficients_low_to_high': [['-1/1'], ['1/1']]}",0.083
+2_2binom_n_2,35,2,"['Q^-1', 'Q^-1']",found,1,0,"{'effective_order': 1, 'effective_degree': 0, 'p_i_coefficients_low_to_high': [['-1/1'], ['1/1']]}",0.889
+2_3binom_n_2,35,3,"['Q^-1', 'Q^-1', 'Q^-1']",found,1,0,"{'effective_order': 1, 'effective_degree': 0, 'p_i_coefficients_low_to_high': [['-1/1'], ['1/1']]}",8.528

@@ -1,0 +1,3 @@
+Reproducibility materials for the finite-data calibration in the manuscript 'Discovery Depth of Integer Sequences' by Madjid Mirzavaziri and Daniel Yaqubi.
+Contents: Python source code; eight 35-term input prefixes; finite-data search results; recurrence witnesses; transform-validation output; run metadata.
+The computation uses Python 3.10+ and only the standard library. See README.md for instructions and conventions.

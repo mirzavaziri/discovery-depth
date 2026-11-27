@@ -1,0 +1,13 @@
+{
+  "title": "Discovery depth of integer sequences: finite-data calibration",
+  "upload_type": "software",
+  "description": "<p>Reproducibility archive for the paper <em>Discovery Depth of Integer Sequences</em> by Madjid Mirzavaziri and Daniel Yaqubi.</p><p>The discovery depth of a sequence is the least cost of a chain of invertible transforms (binomial, partial sums, INVERT, EULER, EXP/LOG, multiplication by n!, multiplication by 2^{binom(n,2)}, and their inverses) that carries it to a P-recursive sequence. This archive contains a Python implementation of the finite-data version of discovery depth, which uses exact rational arithmetic and only the standard library. It searches all chains of cost at most 3 and tests for recurrences of order and degree at most 4, with at least five more equations than unknowns.</p><p>The program is calibrated on eight sequences discussed in the paper: the unit step, the derangements (A000166), the partitions (A000041), the Bell numbers (A000110), the connected labelled graphs (A001187, with c_0 = 0), and 2^{k binom(n,2)} for k = 1, 2, 3. On 35 terms it returns depths 0, 0, 1, 1, 2, 1, 2 and 3, with explicit transform chains and recurrence witnesses. The archive also contains checks of all seven transform–inverse pairs and of three combinatorial identities, the input data with sources and conventions, and SHA-256 checksums.</p><p>The computed values are finite-data depths under the stated bounds, not proofs of exact depth. In particular, the value 2 for connected labelled graphs agrees with a conjecture of the paper but does not prove it.</p>",
+  "creators": [
+    {"name": "Mirzavaziri, Madjid", "affiliation": "Ferdowsi University of Mashhad"},
+    {"name": "Yaqubi, Daniel", "affiliation": "University of Torbat-e Jam"}
+  ],
+  "keywords": ["discovery depth", "integer sequences", "P-recursive sequences", "sequence transforms", "OEIS", "reproducibility"],
+  "license": "MIT",
+  "version": "1.0.0",
+  "language": "eng"
+}

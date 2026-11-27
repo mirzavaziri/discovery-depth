@@ -1,0 +1,205 @@
+[
+  {
+    "sequence": "unit_step_0_1_1",
+    "N": 35,
+    "depth": 0,
+    "chain": [],
+    "status": "found",
+    "order_bound": 1,
+    "degree_bound": 1,
+    "recurrence_witness": {
+      "effective_order": 1,
+      "effective_degree": 1,
+      "p_i_coefficients_low_to_high": [
+        [
+          "0/1",
+          "-1/1"
+        ],
+        [
+          "0/1",
+          "1/1"
+        ]
+      ]
+    },
+    "elapsed_seconds": 0.001
+  },
+  {
+    "sequence": "derangements_A000166",
+    "N": 35,
+    "depth": 0,
+    "chain": [],
+    "status": "found",
+    "order_bound": 2,
+    "degree_bound": 1,
+    "recurrence_witness": {
+      "effective_order": 2,
+      "effective_degree": 1,
+      "p_i_coefficients_low_to_high": [
+        [
+          "-1/1",
+          "-1/1"
+        ],
+        [
+          "-1/1",
+          "-1/1"
+        ],
+        [
+          "1/1"
+        ]
+      ]
+    },
+    "elapsed_seconds": 0.003
+  },
+  {
+    "sequence": "partitions_A000041",
+    "N": 35,
+    "depth": 1,
+    "chain": [
+      "EULER^-1"
+    ],
+    "status": "found",
+    "order_bound": 1,
+    "degree_bound": 1,
+    "recurrence_witness": {
+      "effective_order": 1,
+      "effective_degree": 1,
+      "p_i_coefficients_low_to_high": [
+        [
+          "0/1",
+          "-1/1"
+        ],
+        [
+          "0/1",
+          "1/1"
+        ]
+      ]
+    },
+    "elapsed_seconds": 0.047
+  },
+  {
+    "sequence": "Bell_A000110",
+    "N": 35,
+    "depth": 1,
+    "chain": [
+      "LOG"
+    ],
+    "status": "found",
+    "order_bound": 1,
+    "degree_bound": 1,
+    "recurrence_witness": {
+      "effective_order": 1,
+      "effective_degree": 1,
+      "p_i_coefficients_low_to_high": [
+        [
+          "0/1",
+          "-1/1"
+        ],
+        [
+          "0/1",
+          "1/1"
+        ]
+      ]
+    },
+    "elapsed_seconds": 0.054
+  },
+  {
+    "sequence": "connected_labelled_graphs_c0_0_A001187",
+    "N": 35,
+    "depth": 2,
+    "chain": [
+      "EXP",
+      "Q^-1"
+    ],
+    "status": "found",
+    "order_bound": 1,
+    "degree_bound": 0,
+    "recurrence_witness": {
+      "effective_order": 1,
+      "effective_degree": 0,
+      "p_i_coefficients_low_to_high": [
+        [
+          "-1/1"
+        ],
+        [
+          "1/1"
+        ]
+      ]
+    },
+    "elapsed_seconds": 0.828
+  },
+  {
+    "sequence": "2_binom_n_2",
+    "N": 35,
+    "depth": 1,
+    "chain": [
+      "Q^-1"
+    ],
+    "status": "found",
+    "order_bound": 1,
+    "degree_bound": 0,
+    "recurrence_witness": {
+      "effective_order": 1,
+      "effective_degree": 0,
+      "p_i_coefficients_low_to_high": [
+        [
+          "-1/1"
+        ],
+        [
+          "1/1"
+        ]
+      ]
+    },
+    "elapsed_seconds": 0.083
+  },
+  {
+    "sequence": "2_2binom_n_2",
+    "N": 35,
+    "depth": 2,
+    "chain": [
+      "Q^-1",
+      "Q^-1"
+    ],
+    "status": "found",
+    "order_bound": 1,
+    "degree_bound": 0,
+    "recurrence_witness": {
+      "effective_order": 1,
+      "effective_degree": 0,
+      "p_i_coefficients_low_to_high": [
+        [
+          "-1/1"
+        ],
+        [
+          "1/1"
+        ]
+      ]
+    },
+    "elapsed_seconds": 0.889
+  },
+  {
+    "sequence": "2_3binom_n_2",
+    "N": 35,
+    "depth": 3,
+    "chain": [
+      "Q^-1",
+      "Q^-1",
+      "Q^-1"
+    ],
+    "status": "found",
+    "order_bound": 1,
+    "degree_bound": 0,
+    "recurrence_witness": {
+      "effective_order": 1,
+      "effective_degree": 0,
+      "p_i_coefficients_low_to_high": [
+        [
+          "-1/1"
+        ],
+        [
+          "1/1"
+        ]
+      ]
+    },
+    "elapsed_seconds": 8.528
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "run_type": "calibration_self_test",
+  "python_version": "3.13.5",
+  "N": 35,
+  "max_order": 4,
+  "max_degree": 4,
+  "margin": 5,
+  "budget": 3,
+  "transform_count": 14,
+  "script_sha256": "755a1835338a99106bec5be6e720de31129ecacc2be1ee3fdcfba210693e5046",
+  "date_utc": "2026-11-26T18:19:27Z"
+}
