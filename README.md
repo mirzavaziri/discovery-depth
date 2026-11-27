@@ -1,5 +1,7 @@
 # Discovery depth of integer sequences: finite-data calibration
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24582602.svg)](https://doi.org/10.5281/zenodo.24582602)
+
 This archive reproduces the finite-data calibration reported in the manuscript *Discovery Depth of Integer Sequences* by Madjid Mirzavaziri and Daniel Yaqubi.
 It contains eight selected sequences, their first 35 terms (internally indexed from n=0), the exact-rational Python implementation, machine-readable results, recurrence witnesses, transform-validation checks, and run metadata.
 
@@ -43,4 +45,4 @@ The code is released under the MIT License (see `LICENSE`). The data and result 
 
 ## Citation
 
-If you use this archive, please cite it through its Zenodo DOI (see `CITATION.cff`) and the accompanying paper.
+If you use this archive, please cite it through its Zenodo DOI, [10.5281/zenodo.24582602](https://doi.org/10.5281/zenodo.24582602) and the accompanying paper.
