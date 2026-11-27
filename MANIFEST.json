@@ -11,8 +11,8 @@
   },
   {
     "path": "CITATION.cff",
-    "bytes": 618,
-    "sha256": "8b97ee7553d42796f588ed6d9b8e999c2c60429ef5ec03826a468601c089dbae"
+    "bytes": 649,
+    "sha256": "5738244b67e84fd102c1a1b557b4535b50cda5054ea3be4ba03bfb69cfddef54"
   },
   {
     "path": "CITATION.txt",
@@ -26,8 +26,8 @@
   },
   {
     "path": "README.md",
-    "bytes": 3584,
-    "sha256": "92172408e1cba6848240b81c163fbf9eec4f562e9f9b20ef6a63ea02cc8541e8"
+    "bytes": 3740,
+    "sha256": "efd2a0c9f85583fb186895430aa942ee65cf9330c40ca3c7599948a364bd1b7f"
   },
   {
     "path": "code/reproduce_calibration.py",
